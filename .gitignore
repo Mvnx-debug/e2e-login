@@ -1,0 +1,58 @@
+# Node dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+lib/
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+.nyc_output/
+coverage/*
+
+# Jest
+jest-cache/
+jest-junit.xml
+test-results.xml
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.*.local
+.env.local
+.env.test
+.env.production
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Misc caches
+.cache/
+.eslintcache
+
+# VS Code Test
+.vscode-test/
+
+# Optional: ignore lockfiles or package manager artifacts if you use them locally
+# (Uncomment only if you know you don't want to commit lockfiles)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
